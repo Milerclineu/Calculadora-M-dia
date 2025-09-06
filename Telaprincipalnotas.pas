@@ -86,17 +86,17 @@ begin
   if Media >= 7 then
   begin
     lblResult.Font.Color  := clGreen;
-    lblResult.Caption := edtNomeAluno.Text + ' APROVADO(A)';
+    lblResult.Caption := edtNomeAluno.Text + ' está Aprovado(A)';
   end
   else if Media >= 5.0 then
   begin
-    lblResult.Font.Color  := clWebOrange;
-    lblResult.Caption := edtNomeAluno.Text + ' RECUPERAÇÃO';
+    lblResult.Font.Color  := clWebDarkgoldenrod;
+    lblResult.Caption := edtNomeAluno.Text + ' está em Recuperação';
   end
   else
   begin
     lblResult.Font.Color  := clRed;
-    lblResult.Caption := edtNomeAluno.Text + ' REPROVADO(A)';
+    lblResult.Caption := edtNomeAluno.Text + ' está Reprovado(A)';
   end;
 end;
 

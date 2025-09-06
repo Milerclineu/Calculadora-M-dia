@@ -4,7 +4,7 @@
   Caption = 'Calculadora de M'#233'dia'
   ClientHeight = 499
   ClientWidth = 372
-  Color = clWhite
+  Color = clSilver
   DockSite = True
   Font.Charset = ANSI_CHARSET
   Font.Color = clWindowText
@@ -25,10 +25,10 @@
     AutoSize = False
     Caption = 'Calculadora de M'#233'dia'
     Font.Charset = ANSI_CHARSET
-    Font.Color = clWindowText
-    Font.Height = -21
-    Font.Name = 'Arial Black'
-    Font.Style = [fsBold, fsUnderline]
+    Font.Color = clBtnText
+    Font.Height = -24
+    Font.Name = 'Cooper Black'
+    Font.Style = []
     ParentFont = False
     Transparent = True
     Layout = tlCenter
@@ -40,7 +40,7 @@
     Height = 15
     Caption = 'Primeira nota'
     Font.Charset = DEFAULT_CHARSET
-    Font.Color = clWindowText
+    Font.Color = clBlack
     Font.Height = -12
     Font.Name = 'Segoe UI'
     Font.Style = [fsBold]
@@ -53,33 +53,33 @@
     Height = 15
     Caption = 'Segunda nota'
     Font.Charset = DEFAULT_CHARSET
-    Font.Color = clWindowText
+    Font.Color = clBlack
     Font.Height = -12
     Font.Name = 'Segoe UI'
     Font.Style = [fsBold]
     ParentFont = False
   end
   object lblNotaTres: TLabel
-    Left = 12
+    Left = 8
     Top = 206
     Width = 75
     Height = 15
     Caption = 'Terceira Nota'
     Font.Charset = DEFAULT_CHARSET
-    Font.Color = clWindowText
+    Font.Color = clBlack
     Font.Height = -12
     Font.Name = 'Segoe UI'
     Font.Style = [fsBold]
     ParentFont = False
   end
   object lblNomeAluno: TLabel
-    Left = 0
-    Top = 72
+    Left = 3
+    Top = 73
     Width = 87
     Height = 15
     Caption = 'Nome do aluno:'
     Font.Charset = DEFAULT_CHARSET
-    Font.Color = clWindowText
+    Font.Color = clBlack
     Font.Height = -12
     Font.Name = 'Segoe UI'
     Font.Style = [fsBold]
@@ -109,6 +109,12 @@
     Width = 65
     Height = 17
     Caption = 'Resultado'
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clDarkgreen
+    Font.Height = -12
+    Font.Name = 'Arial Black'
+    Font.Style = [fsBold]
+    ParentFont = False
   end
   object edtNota1: TEdit
     Left = 18
@@ -131,7 +137,7 @@
     Height = 25
     Caption = 'Calcular'
     Font.Charset = ANSI_CHARSET
-    Font.Color = clWindowText
+    Font.Color = clGray
     Font.Height = -13
     Font.Name = 'Arial'
     Font.Style = [fsBold]
@@ -140,7 +146,7 @@
     OnClick = btnCalcularClick
   end
   object edtNomeAluno: TEdit
-    Left = 93
+    Left = 94
     Top = 70
     Width = 275
     Height = 25
